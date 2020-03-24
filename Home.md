@@ -4,4 +4,4 @@ Here is where you can find information related to the project but NOT directly r
 
 ## COVID-19 / Coronavirus Information
 
-There is a [page for COVID-19 / Coronavirus information](COVID19-Coronavirus).
+There is a [page for COVID-19 / Coronavirus information](https://github.com/resolvetosavelives/benchmarks/wiki/COVID-19---Coronavirus)
