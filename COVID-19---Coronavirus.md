@@ -5,7 +5,9 @@
 
 # Other WHO Materials
 
-* https://covid-19-response.org
+* Main portal for Coronavirus disease (COVID-19) Pandemic: https://www.who.int/emergencies/diseases/novel-coronavirus-2019
+* RTSL and Benchmarks.org are primarily concerned with Country & Technical Guidance: https://www.who.int/emergencies/diseases/novel-coronavirus-2019/technical-guidance
+* COVID-19 Partners Platform: https://covid-19-response.org
 
 # Non-WHO Materials
 
