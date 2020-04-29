@@ -4,10 +4,11 @@ Here is where you can find information related to the project but NOT directly r
 
 ## Tools and Resource Upon Which This Project Depends
 
-* Folder of the Spreadsheets containing the data, shared via Google Drive --  https://drive.google.com/drive/folders/1_kJdOvhoNfGN5gO0BZcTUuCe15BIhCED?usp=sharing
-* Heroku for deployment / hosting -- https://dashboard.heroku.com/teams/benchmarks/apps
-* SemaphoreCI for build/tests -- https://semaphoreci.com/resolvetosavelives/benchmarks
-* Code Climate -- https://codeclimate.com/github/resolvetosavelives/benchmarks
+* Figma for design [[link](https://www.figma.com/)]
+* Folder of the Spreadsheets containing the data, shared via Google Drive [[link](https://drive.google.com/drive/folders/1_kJdOvhoNfGN5gO0BZcTUuCe15BIhCED?usp=sharing)]
+* Heroku for deployment / hosting [[link](https://dashboard.heroku.com/teams/benchmarks/apps)]
+* SemaphoreCI for build/tests [[link](https://semaphoreci.com/resolvetosavelives/benchmarks)]
+* Code Climate [[link](https://codeclimate.com/github/resolvetosavelives/benchmarks)]
 
 ## ARCHIVED INFO
 
