@@ -12,6 +12,8 @@ Here is where you can find information related to the project but NOT directly r
   * Production
 * SemaphoreCI for build/tests [[link](https://semaphoreci.com/)]
 * Code Climate [[link](https://codeclimate.com/)]
+* Sentry for error reporting [[link](https://sentry.io/)]
+* SendGrid for email sending [[link](https://sendgrid.com/)]
 
 ## ARCHIVED INFO
 
